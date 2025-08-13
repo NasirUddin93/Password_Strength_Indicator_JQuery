@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Password Strength Indicator</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <label for="password">Password</label>
+    <input id="password" type="password" aria-describedby="pw-desc pw-criteria" autocomplete="new-password" />
+    
+    <div class="strength-wrap" aria-hidden="false">
+        <div class="strength-bar" aria-hidden="true">
+            <div id="strengthFill" class="strength-fill"></div>
+        </div>
+        <div id="strengthText" class="strength-text" aria-live="polite">—</div>
+    </div>
+    
+    <p id="pw-desc" class="desc">
+        Use a mix of uppercase, lowercase, numbers, symbols, and at least 8 characters.
+    </p>
+    
+    <ul id="pw-criteria" class="criteria" aria-live="polite">
+        <li><span id="c-length" class="dot no"></span> At least 8 characters</li>
+        <li><span id="c-lower" class="dot no"></span> Lowercase letter (a–z)</li>
+        <li><span id="c-upper" class="dot no"></span> Uppercase letter (A–Z)</li>
+        <li><span id="c-number" class="dot no"></span> Number (0–9)</li>
+        <li><span id="c-special" class="dot no"></span> Special character (e.g. !@#$%)</li>
+    </ul>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
